@@ -1,0 +1,1 @@
+Docs are at this link: https://kamboydev.notion.site/kamboydev/Simple-Console-Menu-Docs-2f60e2af6d57454d864a910df4e82247
